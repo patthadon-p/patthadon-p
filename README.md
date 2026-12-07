@@ -23,16 +23,22 @@ A reusable template for engineering coursework. It supports Thai typesetting and
 
 ## 📚 Repository Index
 
-| Repository | What's inside | Tags |
-| --- | --- | --- |
-| [Traffy Fondue Civic Complaint Analysis](https://github.com/patthadon-p/CEDT-2110403-DSDE-Project) | Team project with Spark notebooks for data prep, training, and prediction. | `Data Science`, `Spark`, `Machine Learning` |
-| [Pattern Recognition](https://github.com/patthadon-p/CEDT-2110573-Pattern-Recognition) | Coursework write-ups with Python code and notebooks. | `Machine Learning`, `Pattern Recognition`, `Coursework` |
-| [Engineering Mathematics II](https://github.com/patthadon-p/CEDT-2110203-CEM-II) | Signals, statistics, and optimization coursework. | `Applied Math`, `Optimization`, `Coursework` |
-| [Statistics for Computer Engineering](https://github.com/patthadon-p/CEDT-2110205-Stats) | Statistics assignments and probability exercises. | `Statistics`, `Probability`, `Coursework` |
-| [Fault Tolerant Computing](https://github.com/patthadon-p/CEDT-2110473-Fault-Tolerant) | Coursework on dependable systems and fault tolerance. | `Fault Tolerance`, `Systems`, `Coursework` |
-| [Software-Defined Systems](https://github.com/patthadon-p/CEDT-2110506-SDS) | Software-defined systems coursework. | `Systems`, `Coursework` |
-| [Computer Security](https://github.com/patthadon-p/CEDT-2110413-Com-Security) | Computer security coursework. | `Security`, `Coursework` |
-| [Introduction to Quantum Computing](https://github.com/patthadon-p/CEDT-2110515-Intro-Quantum) | Quantum computing coursework and Jupyter notebooks. | `Quantum Computing`, `Jupyter`, `Coursework` |
-| [CEDT LaTeX Assignment Template](https://github.com/patthadon-p/CEDT-LaTeX-template) | Shared templates, Thai typesetting, and notebook-to-PDF tooling. | `Tooling`, `LaTeX` |
-| [ESC Recruit Website](https://github.com/patthadon-p/esc-recruit) | TypeScript fork of the ESC recruitment website. | `Web Development`, `TypeScript`, `Fork` |
-| [ap-test](https://github.com/patthadon-p/ap-test) | TypeScript repository. | `TypeScript` |
+| Repository | Type | What's inside | Tags |
+| --- | --- | --- | --- |
+| [Snake RL](https://github.com/enderpalm/snake-rl) | ![Course Project](https://img.shields.io/badge/Course_Project-1D4ED8?style=flat-square) | Team project building a Snake environment for reinforcement learning with Gymnasium. I [refactored code in the notebooks and core modules](https://github.com/enderpalm/snake-rl/commit/164d5011d1952ad0aeb571653b3d1694276ddd60). | `Reinforcement Learning`, `Python`, `Gymnasium` |
+| [Traffy Fondue Civic Complaint Analysis](https://github.com/patthadon-p/CEDT-2110403-DSDE-Project) | ![Course Project](https://img.shields.io/badge/Course_Project-1D4ED8?style=flat-square) | Team project with Spark notebooks for data prep, training, and prediction. | `Data Science`, `Spark`, `Machine Learning` |
+| [Intro AI Final Exam Prep](https://github.com/patthadon-p/INTANIA-2100201-Intro-AI-Final-Preparation) | ![Study Project](https://img.shields.io/badge/Study_Project-6D28D9?style=flat-square) | Interactive HTML lessons and study materials covering six introductory AI lectures. | `AI`, `Machine Learning`, `Interactive Learning` |
+| [Pattern Recognition](https://github.com/patthadon-p/CEDT-2110573-Pattern-Recognition) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Coursework write-ups with Python code and notebooks. | `Machine Learning`, `Pattern Recognition`, `Jupyter` |
+| [Engineering Mathematics II](https://github.com/patthadon-p/CEDT-2110203-CEM-II) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Coursework on signals, statistics, and optimization. | `Applied Math`, `Signals`, `Optimization` |
+| [Statistics for Computer Engineering](https://github.com/patthadon-p/CEDT-2110205-Stats) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Statistics assignments and probability exercises. | `Statistics`, `Probability` |
+| [AI Researcher Course](https://github.com/patthadon-p/vukrosic-ai-researcher-course) | ![Self-study](https://img.shields.io/badge/Self--study-6D28D9?style=flat-square) | Course notebooks on math fundamentals, PyTorch, neural networks, and transformers. | `Deep Learning`, `PyTorch`, `Jupyter` |
+| [Fault Tolerant Computing](https://github.com/patthadon-p/CEDT-2110473-Fault-Tolerant) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Coursework on dependable systems and fault tolerance. | `Fault Tolerance`, `Systems` |
+| [Software-Defined Systems](https://github.com/patthadon-p/CEDT-2110506-SDS) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Coursework for Software-Defined Systems. | `Software-Defined Systems` |
+| [Computer Security](https://github.com/patthadon-p/CEDT-2110413-Com-Security) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Coursework for Computer Security. | `Security` |
+| [Introduction to Quantum Computing](https://github.com/patthadon-p/CEDT-2110515-Intro-Quantum) | ![Coursework](https://img.shields.io/badge/Coursework-475569?style=flat-square) | Quantum computing coursework and Jupyter notebooks. | `Quantum Computing`, `Jupyter` |
+| [Software Development II — Frontend](https://github.com/patthadon-p/SE-DEV-II-Project-FrontEnd) | ![Course Project](https://img.shields.io/badge/Course_Project-1D4ED8?style=flat-square) | Next.js frontend for the Software Development II project. | `Frontend`, `Next.js`, `TypeScript` |
+| [Software Development II — Backend](https://github.com/patthadon-p/SE-DEV-II-Project-BackEnd) | ![Course Project](https://img.shields.io/badge/Course_Project-1D4ED8?style=flat-square) | JavaScript backend with routes, controllers, and models for the Software Development II project. | `Backend`, `JavaScript` |
+| [CEDT LaTeX Assignment Template](https://github.com/patthadon-p/CEDT-LaTeX-template) | ![Side Project](https://img.shields.io/badge/Side_Project-047857?style=flat-square) | Shared assignment templates with Thai typesetting and notebook-to-PDF tooling. | `LaTeX`, `Developer Tooling` |
+| [ESC Recruit Website](https://github.com/patthadon-p/esc-recruit-website) | ![ESC Chula](https://img.shields.io/badge/ESC_Chula-9D174D?style=flat-square) | TypeScript fork of the ESC Chula recruitment website. | `Web Development`, `TypeScript`, `Fork` |
+| [ap-test](https://github.com/patthadon-p/ap-test) | ![Experiment](https://img.shields.io/badge/Experiment-92400E?style=flat-square) | TypeScript repository with an Express.js app. | `TypeScript`, `Express.js` |
+| [GitHub Profile README](https://github.com/patthadon-p/patthadon-p) | ![Profile](https://img.shields.io/badge/Profile-475569?style=flat-square) | Source for this GitHub profile and repository index. | `Markdown`, `Portfolio` |
